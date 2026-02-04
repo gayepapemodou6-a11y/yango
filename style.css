@@ -1,0 +1,49 @@
+.header-logo img{
+    width:60px ;
+    height: 40px;
+}
+.header-logo{
+    gap: 440px;
+    display: flex;
+    
+}
+.traits{
+    width: 30px;
+}
+.font-group{
+    display: flex;
+    align-items: center;
+    gap: 150px;
+    background-color: lightgray;
+    border-radius: 15px;
+}
+.font-group img{
+    width: 40px;
+}
+.ensemble hr {
+    
+    margin-left: 60px;
+}
+.ensemble p {
+    display: flex;
+    margin-left: 60px;
+}
+.ensemble i{
+    background-color: lightgray;
+    padding: 15px;
+    border-radius: 20px;
+}
+.ensemble div{
+    display: flex;
+    align-items: center;
+}
+.bas img{
+   border-radius: 20px;
+   flex-wrap:wrap;
+   height: 400px;
+   width: 500px;
+
+}
+.image img{
+    width: 500px;
+}
